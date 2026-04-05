@@ -1,0 +1,14 @@
+C:\Projects\Porozova\Porozova\bin\Debug\net9.0\Porozova.exe
+C:\Projects\Porozova\Porozova\bin\Debug\net9.0\Porozova.deps.json
+C:\Projects\Porozova\Porozova\bin\Debug\net9.0\Porozova.runtimeconfig.json
+C:\Projects\Porozova\Porozova\bin\Debug\net9.0\Porozova.dll
+C:\Projects\Porozova\Porozova\bin\Debug\net9.0\Porozova.pdb
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\Porozova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\Porozova.AssemblyInfoInputs.cache
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\Porozova.AssemblyInfo.cs
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\Porozova.csproj.CoreCompileInputs.cache
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\Porozova.dll
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\refint\Porozova.dll
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\Porozova.pdb
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\Porozova.genruntimeconfig.cache
+C:\Projects\Porozova\Porozova\obj\Debug\net9.0\ref\Porozova.dll

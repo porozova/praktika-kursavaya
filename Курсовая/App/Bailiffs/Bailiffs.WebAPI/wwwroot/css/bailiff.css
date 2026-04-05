@@ -1,0 +1,246 @@
+/* Bailiff page specific styles */
+.page-header-custom {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border-color);
+}
+
+.page-icon {
+    font-size: 3rem;
+    color: var(--accent-color);
+}
+
+.page-title-custom {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.page-subtitle-custom {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    margin-top: 0.25rem;
+}
+
+.btn-back {
+    background: rgba(52, 152, 219, 0.1);
+    color: var(--accent-color);
+    border: 2px solid rgba(52, 152, 219, 0.3);
+    border-radius: 10px;
+    padding: 0.625rem 1.5rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.btn-back:hover {
+    background: rgba(52, 152, 219, 0.2);
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.2);
+}
+
+.btn-add {
+    background: var(--gradient-accent);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.625rem 1.5rem;
+    font-weight: 600;
+    transition: var(--transition);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.btn-add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(52, 152, 219, 0.4);
+    color: white;
+}
+
+.table-wrapper {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border-color);
+}
+
+.table-modern {
+    margin-bottom: 0;
+}
+
+.table-modern thead th {
+    background: var(--gradient-primary);
+    color: white;
+    border: none;
+    padding: 1.25rem 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.table-modern tbody tr {
+    transition: var(--transition);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table-modern tbody tr:hover {
+    background: rgba(52, 152, 219, 0.05);
+    transform: scale(1.01);
+}
+
+.table-modern tbody td {
+    padding: 1.25rem 1rem;
+    vertical-align: middle;
+    border-top: none;
+}
+
+.btn-square {
+    border-radius: 8px !important;
+    width: 2.5em !important;
+    height: 2.5em !important;
+    padding: 0 !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.btn-square.btn-edit {
+    background: rgba(52, 152, 219, 0.1);
+    color: var(--accent-color);
+    border-color: rgba(52, 152, 219, 0.3);
+}
+
+.btn-square.btn-edit:hover {
+    background: rgba(52, 152, 219, 0.2);
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.btn-square.btn-delete {
+    background: rgba(231, 76, 60, 0.1);
+    color: var(--danger-color);
+    border-color: rgba(231, 76, 60, 0.3);
+}
+
+.btn-square.btn-delete:hover {
+    background: rgba(231, 76, 60, 0.2);
+    border-color: var(--danger-color);
+    color: var(--danger-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+}
+
+.modal-modern {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header-modern {
+    background: var(--gradient-primary);
+    color: white;
+    border-radius: 16px 16px 0 0;
+    padding: 1.5rem;
+    border-bottom: none;
+}
+
+.modal-header-modern .modal-title {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.modal-footer-modern {
+    border-top: 1px solid var(--border-color);
+    padding: 1.5rem;
+    border-radius: 0 0 16px 16px;
+}
+
+.btn-cancel {
+    background: rgba(108, 117, 125, 0.1);
+    color: #6c757d;
+    border: 2px solid rgba(108, 117, 125, 0.3);
+    border-radius: 10px;
+    padding: 0.625rem 1.5rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.btn-cancel:hover {
+    background: rgba(108, 117, 125, 0.2);
+    border-color: #6c757d;
+    color: #6c757d;
+}
+
+.btn-save {
+    background: var(--gradient-accent);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.625rem 1.5rem;
+    font-weight: 600;
+    transition: var(--transition);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.btn-save:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(52, 152, 219, 0.4);
+    color: white;
+}
+
+.form-control-modern {
+    border-radius: 10px;
+    border: 2px solid var(--border-color);
+    padding: 0.75rem 1rem;
+    transition: var(--transition);
+}
+
+.form-control-modern:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+}
+
+.form-check-modern .form-check-input {
+    width: 1.25rem;
+    height: 1.25rem;
+    cursor: pointer;
+    border: 2px solid var(--border-color);
+}
+
+.form-check-modern .form-check-input:checked {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.badge {
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .page-header-custom .d-flex {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    
+    .page-header-custom .d-flex > div:last-child {
+        margin-top: 1rem;
+        width: 100%;
+    }
+    
+    .btn-back, .btn-add {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}
+

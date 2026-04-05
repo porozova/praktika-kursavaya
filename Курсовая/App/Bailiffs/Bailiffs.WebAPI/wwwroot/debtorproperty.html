@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Имущество должников</title>
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="/css/debtorproperty.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div class="container py-5">
+        <div class="page-header-custom mb-4">
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-house-door page-icon me-3"></i>
+                    <div>
+                        <h1 class="page-title-custom mb-0">Имущество должников</h1>
+                        <p class="page-subtitle-custom mb-0">Учет имущества должников и его статуса</p>
+                    </div>
+                </div>
+                <div>
+                    <a href="index.html" class="btn btn-back me-2">
+                        <i class="bi bi-house-door me-2"></i>На главную
+                    </a>
+                    <button id="addBtn" class="btn btn-add">
+                        <i class="bi bi-plus-circle me-2"></i>Добавить
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <div class="table-responsive">
+                <table class="table table-modern align-middle" id="debtorPropertyTable">
+                    <thead>
+                        <tr>
+                            <th><i class="bi bi-hash me-2"></i>ID</th>
+                            <th><i class="bi bi-person me-2"></i>Должник</th>
+                            <th><i class="bi bi-box me-2"></i>Тип имущества</th>
+                            <th><i class="bi bi-file-text me-2"></i>Описание</th>
+                            <th><i class="bi bi-currency-exchange me-2"></i>Оценочная стоимость</th>
+                            <th><i class="bi bi-lock me-2"></i>Арестован</th>
+                            <th class="text-center"><i class="bi bi-gear me-2"></i>Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- JS Data -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal для добавления/редактирования -->
+    <div class="modal fade" id="debtorPropertyModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content modal-modern">
+                <div class="modal-header modal-header-modern">
+                    <h5 class="modal-title" id="debtorPropertyModalTitle">
+                        <i class="bi bi-house-door me-2"></i>Добавить имущество
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <form id="debtorPropertyForm">
+                    <div class="modal-body">
+                        <input type="hidden" id="debtorPropertyId" name="id">
+                        <div class="mb-3">
+                            <label for="debtorId" class="form-label">
+                                <i class="bi bi-person me-2"></i>Должник <span class="text-danger">*</span>
+                            </label>
+                            <select class="form-select form-control-modern" id="debtorId" name="debtorId" required>
+                                <option value="">Выберите должника</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="propertyType" class="form-label">
+                                <i class="bi bi-box me-2"></i>Тип имущества <span class="text-danger">*</span>
+                            </label>
+                            <input type="text" class="form-control form-control-modern" id="propertyType" name="propertyType" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="description" class="form-label">
+                                <i class="bi bi-file-text me-2"></i>Описание
+                            </label>
+                            <textarea class="form-control form-control-modern" id="description" name="description" rows="3"></textarea>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="estimatedValue" class="form-label">
+                                    <i class="bi bi-currency-exchange me-2"></i>Оценочная стоимость
+                                </label>
+                                <input type="number" step="0.01" class="form-control form-control-modern" id="estimatedValue" name="estimatedValue">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label d-block">&nbsp;</label>
+                                <div class="form-check-modern">
+                                    <input type="checkbox" class="form-check-input" id="isArrested" name="isArrested">
+                                    <label class="form-check-label" for="isArrested">
+                                        <i class="bi bi-lock me-2"></i>Арестован
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer modal-footer-modern">
+                        <button type="button" class="btn btn-cancel" data-bs-dismiss="modal">
+                            <i class="bi bi-x-circle me-2"></i>Отмена
+                        </button>
+                        <button type="submit" class="btn btn-save">
+                            <i class="bi bi-check-circle me-2"></i>Сохранить
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/debtorproperty.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,7 @@
+/* Debtor page specific styles - используем те же стили что и bailiff */
+@import url('bailiff.css');
+
+.page-icon {
+    color: #e74c3c;
+}
+

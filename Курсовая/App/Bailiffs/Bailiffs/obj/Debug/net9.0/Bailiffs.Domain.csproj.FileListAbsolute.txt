@@ -1,0 +1,11 @@
+C:\Projects\Bailiffs\Bailiffs\bin\Debug\net9.0\Bailiffs.Domain.deps.json
+C:\Projects\Bailiffs\Bailiffs\bin\Debug\net9.0\Bailiffs.Domain.dll
+C:\Projects\Bailiffs\Bailiffs\bin\Debug\net9.0\Bailiffs.Domain.pdb
+C:\Projects\Bailiffs\Bailiffs\obj\Debug\net9.0\Bailiffs.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Bailiffs\Bailiffs\obj\Debug\net9.0\Bailiffs.Domain.AssemblyInfoInputs.cache
+C:\Projects\Bailiffs\Bailiffs\obj\Debug\net9.0\Bailiffs.Domain.AssemblyInfo.cs
+C:\Projects\Bailiffs\Bailiffs\obj\Debug\net9.0\Bailiffs.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\Bailiffs\Bailiffs\obj\Debug\net9.0\Bailiffs.Domain.dll
+C:\Projects\Bailiffs\Bailiffs\obj\Debug\net9.0\refint\Bailiffs.Domain.dll
+C:\Projects\Bailiffs\Bailiffs\obj\Debug\net9.0\Bailiffs.Domain.pdb
+C:\Projects\Bailiffs\Bailiffs\obj\Debug\net9.0\ref\Bailiffs.Domain.dll

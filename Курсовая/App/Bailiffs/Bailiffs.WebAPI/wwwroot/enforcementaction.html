@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Исполнительные действия</title>
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="/css/enforcementaction.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div class="container py-5">
+        <div class="page-header-custom mb-4">
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-clipboard-data page-icon me-3"></i>
+                    <div>
+                        <h1 class="page-title-custom mb-0">Исполнительные действия</h1>
+                        <p class="page-subtitle-custom mb-0">Учет исполнительных действий по производствам</p>
+                    </div>
+                </div>
+                <div>
+                    <a href="index.html" class="btn btn-back me-2">
+                        <i class="bi bi-house-door me-2"></i>На главную
+                    </a>
+                    <button id="addBtn" class="btn btn-add">
+                        <i class="bi bi-plus-circle me-2"></i>Добавить
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <div class="table-responsive">
+                <table class="table table-modern align-middle" id="enforcementActionTable">
+                    <thead>
+                        <tr>
+                            <th><i class="bi bi-hash me-2"></i>ID</th>
+                            <th><i class="bi bi-folder-check me-2"></i>Производство</th>
+                            <th><i class="bi bi-calendar me-2"></i>Дата действия</th>
+                            <th><i class="bi bi-tag me-2"></i>Тип действия</th>
+                            <th><i class="bi bi-file-text me-2"></i>Описание</th>
+                            <th><i class="bi bi-check-circle me-2"></i>Результат</th>
+                            <th class="text-center"><i class="bi bi-gear me-2"></i>Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- JS Data -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal для добавления/редактирования -->
+    <div class="modal fade" id="enforcementActionModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content modal-modern">
+                <div class="modal-header modal-header-modern">
+                    <h5 class="modal-title" id="enforcementActionModalTitle">
+                        <i class="bi bi-clipboard-data me-2"></i>Добавить исполнительное действие
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <form id="enforcementActionForm">
+                    <div class="modal-body">
+                        <input type="hidden" id="enforcementActionId" name="id">
+                        <div class="mb-3">
+                            <label for="caseId" class="form-label">
+                                <i class="bi bi-folder-check me-2"></i>Исполнительное производство <span class="text-danger">*</span>
+                            </label>
+                            <select class="form-select form-control-modern" id="caseId" name="caseId" required>
+                                <option value="">Выберите производство</option>
+                            </select>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="actionDate" class="form-label">
+                                    <i class="bi bi-calendar me-2"></i>Дата действия <span class="text-danger">*</span>
+                                </label>
+                                <input type="date" class="form-control form-control-modern" id="actionDate" name="actionDate" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="actionType" class="form-label">
+                                    <i class="bi bi-tag me-2"></i>Тип действия <span class="text-danger">*</span>
+                                </label>
+                                <input type="text" class="form-control form-control-modern" id="actionType" name="actionType" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="description" class="form-label">
+                                <i class="bi bi-file-text me-2"></i>Описание
+                            </label>
+                            <textarea class="form-control form-control-modern" id="description" name="description" rows="3"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label for="result" class="form-label">
+                                <i class="bi bi-check-circle me-2"></i>Результат
+                            </label>
+                            <textarea class="form-control form-control-modern" id="result" name="result" rows="2"></textarea>
+                        </div>
+                    </div>
+                    <div class="modal-footer modal-footer-modern">
+                        <button type="button" class="btn btn-cancel" data-bs-dismiss="modal">
+                            <i class="bi bi-x-circle me-2"></i>Отмена
+                        </button>
+                        <button type="submit" class="btn btn-save">
+                            <i class="bi bi-check-circle me-2"></i>Сохранить
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/enforcementaction.js"></script>
+</body>
+</html>
+
